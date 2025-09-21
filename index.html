@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home — Eclipse</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome CDN -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Your custom styles -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+
+    <div class="container-fluid">
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <a class="navbar-brand logo-text" href="index.html" aria-label="ECLIPSE — Jewelry">
+                <div class="logo-inner">
+                    <span class="brand-name">ECLIPSE</span>
+                    <span class="brand-sub">JEWELRY</span>
+                    <span class="ring ring-1" aria-hidden="true"></span>
+                    <span class="ring ring-2" aria-hidden="true"></span>
+                </div>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain"
+                aria-controls="navMain" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMain">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                    <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
+                    <!-- ✅ Cart Dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="cartDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            🛒 Cart (<span id="cartCount">0</span>)
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end p-3" aria-labelledby="cartDropdown"
+                            style="min-width:300px; max-height:400px; overflow-y:auto;">
+                            <div id="cartDropdownItems"></div>
+                            <hr>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong>Total: $<span id="cartDropdownTotal">0</span></strong>
+                                <a href="cart.html" class="btn btn-primary btn-sm">View All</a>
+                            </div>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+
+    <!-- Search Section -->
+    <div class="container my-4">
+        <form id="searchForm" class="row g-2 align-items-center">
+            <!-- Dropdown -->
+            <div class="col-md-2 col-12">
+                <select id="searchType" class="form-select">
+                    <option selected>Search by...</option>
+                    <option value="1">Product Name</option>
+                    <option value="2">Category</option>
+                </select>
+            </div>
+
+            <!-- Input -->
+            <div class="col-md-8 col-12">
+                <input id="searchQuery" class="form-control" type="search" placeholder="Enter your search...">
+            </div>
+
+            <!-- Button-->
+            <div class="col-md-2 col-12">
+                <button class="btn btn-primary w-100" type="submit">Search</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Products Section -->
+    <div class="container my-5">
+        <div id="productGrid" class="row g-4">
+            <!-- Product 1 -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card perfume-card text-center p-3">
+                    <img src="IMG/OIP (3).webp" class="card-img-top rounded" alt="Dior Sauvage">
+                    <div class="card-body">
+                        <h5 class="brand-name">Dior Sauvage</h5>
+                        <p class="price">$120</p>
+                        <p class="category">Men Perfume</p>
+                        <div class="d-flex justify-content-center align-items-center gap-3">
+                            <label class="heart-container">
+                                <input type="checkbox">
+                                <i class="fa fa-heart"></i>
+                            </label>
+                            <button class="btn btn-dark btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card perfume-card text-center p-3">
+                    <img src="IMG/OIP (1).webp" class="card-img-top rounded" alt="Chanel Bleu">
+                    <div class="card-body">
+                        <h5 class="brand-name">Chanel Bleu</h5>
+                        <p class="price">$150</p>
+                        <p class="category">Men Perfume</p>
+                        <div class="d-flex justify-content-center align-items-center gap-3">
+                            <label class="heart-container">
+                                <input type="checkbox">
+                                <i class="fa fa-heart"></i>
+                            </label>
+                            <button class="btn btn-dark btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card perfume-card text-center p-3">
+                    <img src="IMG/49435e2e-4d78-4720-be13-2bfc4c5abe5b.png" class="card-img-top rounded"
+                        alt="Gucci Guilty">
+                    <div class="card-body">
+                        <h5 class="brand-name">Gucci Guilty</h5>
+                        <p class="price">$110</p>
+                        <p class="category">Women Perfume</p>
+                        <div class="d-flex justify-content-center align-items-center gap-3">
+                            <label class="heart-container">
+                                <input type="checkbox">
+                                <i class="fa fa-heart"></i>
+                            </label>
+                            <button class="btn btn-dark btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card perfume-card text-center p-3">
+                    <img src="IMG/8a4d578e-2047-4a11-9da5-839e6ec0a957.png" class="card-img-top rounded"
+                        alt="Armani Code">
+                    <div class="card-body">
+                        <h5 class="brand-name">Armani Code</h5>
+                        <p class="price">$140</p>
+                        <p class="category">Men Perfume</p>
+                        <div class="d-flex justify-content-center align-items-center gap-3">
+                            <label class="heart-container">
+                                <input type="checkbox">
+                                <i class="fa fa-heart"></i>
+                            </label>
+                            <button class="btn btn-dark btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card perfume-card text-center p-3">
+                    <img src="IMG/5bfe9379-eceb-46b3-8b88-0e86e747aa90.png" class="card-img-top rounded"
+                        alt="YSL Libre">
+                    <div class="card-body">
+                        <h5 class="brand-name">YSL Libre</h5>
+                        <p class="price">$160</p>
+                        <p class="category">Women Perfume</p>
+                        <div class="d-flex justify-content-center align-items-center gap-3">
+                            <label class="heart-container">
+                                <input type="checkbox">
+                                <i class="fa fa-heart"></i>
+                            </label>
+                            <button class="btn btn-dark btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card perfume-card text-center p-3">
+                    <img src="IMG/a26987a1-c9f8-4644-ad0a-be94d7a221d3.png" class="card-img-top rounded"
+                        alt="Versace Eros">
+                    <div class="card-body">
+                        <h5 class="brand-name">Versace Eros</h5>
+                        <p class="price">$130</p>
+                        <p class="category">Men Perfume</p>
+                        <div class="d-flex justify-content-center align-items-center gap-3">
+                            <label class="heart-container">
+                                <input type="checkbox">
+                                <i class="fa fa-heart"></i>
+                            </label>
+                            <button class="btn btn-dark btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 7 -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card perfume-card text-center p-3">
+                    <img src="IMG/5820353a-def6-4eff-9b34-b02acae81315.png" class="card-img-top rounded"
+                        alt="Tom Ford Noir">
+                    <div class="card-body">
+                        <h5 class="brand-name">Tom Ford Noir</h5>
+                        <p class="price">$170</p>
+                        <p class="category">Unisex Perfume</p>
+                        <div class="d-flex justify-content-center align-items-center gap-3">
+                            <label class="heart-container">
+                                <input type="checkbox">
+                                <i class="fa fa-heart"></i>
+                            </label>
+                            <button class="btn btn-dark btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 8 -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card perfume-card text-center p-3">
+                    <img src="IMG/08861d74-e578-4e55-9e8a-a98763e24831.png" class="card-img-top rounded"
+                        alt="Burberry Her">
+                    <div class="card-body">
+                        <h5 class="brand-name">Burberry Her</h5>
+                        <p class="price">$115</p>
+                        <p class="category">Women Perfume</p>
+                        <div class="d-flex justify-content-center align-items-center gap-3">
+                            <label class="heart-container">
+                                <input type="checkbox">
+                                <i class="fa fa-heart"></i>
+                            </label>
+                            <button class="btn btn-dark btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 9 -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card perfume-card text-center p-3">
+                    <img src="IMG/abc89574-838d-480a-aa2d-7e20bc55751c.png" class="card-img-top rounded"
+                        alt="Calvin Klein Euphoria">
+                    <div class="card-body">
+                        <h5 class="brand-name">Calvin Klein Euphoria</h5>
+                        <p class="price">$125</p>
+                        <p class="category">Unisex Perfume</p>
+                        <div class="d-flex justify-content-center align-items-center gap-3">
+                            <label class="heart-container">
+                                <input type="checkbox">
+                                <i class="fa fa-heart"></i>
+                            </label>
+                            <button class="btn btn-dark btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Bootstrap JS bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Page specific JS (optional) -->
+    <script src="assets/js/home.js"></script>
+
+
+</body>
+
+</html>

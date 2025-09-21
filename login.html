@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login — Eclipse</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+      <div class="container-fluid">
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <a class="navbar-brand logo-text" href="index.html" aria-label="ECLIPSE — Jewelry">
+                <div class="logo-inner">
+                    <span class="brand-name">ECLIPSE</span>
+                    <span class="brand-sub">JEWELRY</span>
+
+                    <span class="ring ring-1" aria-hidden="true"></span>
+                    <span class="ring ring-2" aria-hidden="true"></span>
+                </div>
+            </a>
+            <div class="collapse navbar-collapse" id="navMain">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                    <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+
+    <!-- LOGIN FORM -->
+    <div class="page-wrap d-flex justify-content-center align-items-center vh-100">
+        <div class="form-box shadow p-4 rounded bg-white">
+            <form id="loginForm" class="form">
+                <span class="title h4">Log in</span>
+                <span class="subtitle d-block mb-3">Access your account</span>
+
+                <div class="form-container mb-3">
+                    <input type="email" name="email" class="form-control mb-2" placeholder="Email" required>
+                    <input type="password" name="password" class="form-control mb-2" placeholder="Password" required>
+                </div>
+
+                <button type="submit" class="btn btn-dark w-100">Log in</button>
+            </form>
+
+            <div class="form-section text-center mt-3">
+                <p class="mb-0">Don’t have an account? <a href="register.html">Sign up</a></p>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/login.js"></script>
+</body>
+
+</html>

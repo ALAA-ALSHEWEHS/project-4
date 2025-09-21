@@ -1,0 +1,434 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Montserrat:wght@300;500;700&display=swap");
+
+:root {
+  --bg: #fff;
+  --muted: #6b7280;
+  --accent: #c77b7b;
+  --dark: #0b0b0b;
+}
+
+/* Reset */
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto,
+    "Noto Sans", sans-serif;
+  margin: 0;
+  background: var(--bg);
+  color: var(--dark);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Navbar */
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-inline-start: 0;
+}
+.navbar {
+  padding: 0.6rem 0;
+}
+.nav-link {
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.75) !important;
+  transition: color 0.18s, transform 0.15s;
+}
+.nav-link:hover {
+  color: var(--accent) !important;
+  transform: translateY(-2px);
+}
+
+/* Logo */
+.logo-img {
+  width: 160px;
+  height: auto;
+  display: block;
+}
+.logo-name {
+  font-family: "Playfair Display", serif;
+  font-size: 1.25rem;
+  color: var(--dark);
+  letter-spacing: -1px;
+  font-weight: 700;
+  margin: 0;
+}
+.logo-slogan {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: 2px;
+}
+.logo-text {
+  display: inline-block;
+  text-decoration: none;
+  color: inherit;
+}
+.logo-inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  align-items: flex-start;
+  padding-inline-end: 6px;
+}
+.brand-name {
+  font-family: "Playfair Display", serif;
+  font-size: 36px;
+  line-height: 0.9;
+  letter-spacing: -3px;
+  font-weight: 700;
+  color: var(--dark);
+  margin: 0;
+}
+.brand-sub {
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  color: #7b6f6f;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* Decorative rings */
+.ring {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  background: transparent;
+}
+.ring-1 {
+  width: 26px;
+  height: 26px;
+  border: 2px solid rgba(199, 123, 123, 1);
+  top: -12px;
+  right: 72px;
+  opacity: 0.95;
+}
+.ring-2 {
+  width: 54px;
+  height: 54px;
+  border: 2px solid rgba(199, 123, 123, 1);
+  top: 4px;
+  right: 8px;
+  opacity: 0.8;
+}
+.logo-text:hover .brand-name {
+  color: #a56b6b;
+  transform: translateY(-2px);
+  transition: 0.18s;
+}
+
+/* Hero */
+.hero {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 40px;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  border-radius: 14px;
+  background: #fff;
+}
+.hero-left {
+  flex: 1;
+}
+.hero-right {
+  width: 360px;
+}
+
+/* Buttons */
+.btn-accent {
+  background: linear-gradient(90deg, #c77b7b, #a56b6b);
+  color: #fff;
+  border: 0;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+/* Forms */
+.form-card {
+  max-width: 480px;
+  margin: 40px auto;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(16, 24, 40, 0.06);
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.04);
+}
+.page-wrap {
+  min-height: calc(100vh - 72px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 16px;
+  background: #fafafa;
+}
+.form-box {
+  max-width: 500px;
+  width: 100%;
+  background: #f1f7fe;
+  border-radius: 16px;
+  color: #010101;
+  box-shadow: 0 8px 30px rgba(16, 24, 40, 0.06);
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  padding: 28px 24px 16px;
+  gap: 12px;
+  text-align: center;
+}
+.form-container {
+  border-radius: 8px;
+  background: #fff;
+  margin: 1rem 0 0.5rem;
+  width: 100%;
+}
+.input {
+  border: 0;
+  outline: 0;
+  height: 44px;
+  width: 100%;
+  border-bottom: 1px solid #eee;
+  font-size: 0.95rem;
+  padding: 10px 15px;
+}
+.form-section {
+  padding: 14px 16px;
+  font-size: 0.88rem;
+  background: #e0ecfb;
+  box-shadow: rgb(0 0 0 / 8%) 0 -1px;
+}
+.form-section a {
+  font-weight: 700;
+  color: #0066ff;
+  text-decoration: none;
+}
+.form-section a:hover {
+  color: #005ce6;
+  text-decoration: underline;
+}
+.form button {
+  background: #0066ff;
+  color: #fff;
+  border: 0;
+  border-radius: 24px;
+  padding: 10px 16px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.18s, transform 0.12s;
+}
+.form button:hover {
+  background: #005ce6;
+  transform: translateY(-2px);
+}
+
+/* Cards */
+.perfume-card {
+  border-radius: 20px;
+  transition: transform 0.3s ease;
+}
+.perfume-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+.price {
+  color: #e91e63;
+  font-size: 1rem;
+  margin: 5px 0;
+}
+.category {
+  font-size: 0.9rem;
+  color: gray;
+}
+
+/* Heart toggle */
+.heart-container {
+  position: relative;
+  cursor: pointer;
+}
+.heart-container input {
+  display: none;
+}
+.heart-container i {
+  font-size: 1.5rem;
+  color: #aaa;
+  transition: color 0.3s ease;
+}
+.heart-container input:checked + i {
+  color: red;
+}
+
+/* Card wrapper */
+.card {
+  position: relative;
+  transition: 0.3s ease;
+  border-radius: 30px;
+  filter: drop-shadow(0px 0px 30px rgba(51, 39, 95, 0.5));
+}
+.card:hover {
+  filter: drop-shadow(0px 0px 30px rgba(51, 39, 95, 1));
+}
+.card::after {
+  content: '';
+  position: absolute;
+  z-index: 0;
+  transition: 0.3s ease;
+  height: 98%;
+  width: 98%;
+  top: 1%;
+  left: 1%;
+  border-radius: 28px;
+  background: #fff;
+}
+.card img,
+.card-body {
+  position: relative;
+  z-index: 1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    padding: 20px;
+  }
+  .hero-right {
+    width: 100%;
+  }
+  .logo-img {
+    width: 120px;
+  }
+  .brand-name {
+    font-size: 28px;
+    letter-spacing: -2px;
+  }
+  .ring-1 {
+    right: 56px;
+    top: -10px;
+    width: 22px;
+    height: 22px;
+  }
+  .ring-2 {
+    right: 2px;
+    width: 42px;
+    height: 42px;
+    top: 6px;
+  }
+}
+@media (max-width: 420px) {
+  .brand-name {
+    font-size: 20px;
+  }
+  .brand-sub {
+    font-size: 10px;
+  }
+  .ring-2 {
+    display: none;
+  }
+  .hero-right {
+    display: none;
+  }
+}
+
+/* ---------------- General Card Styles ---------------- */
+.product-card {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  overflow: hidden;
+  background-color: #fff;
+  margin-bottom: 20px;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.product-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* ---------------- Card Body ---------------- */
+.card-body {
+  padding: 15px;
+}
+
+.card-title {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.card-text {
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+/* ---------------- Quantity Control ---------------- */
+.quantity-control {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.quantity-control button {
+  width: 30px;
+  height: 30px;
+  border: none;
+  background-color: #0d6efd;
+  color: #fff;
+  font-size: 1.1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.quantity-control button:hover {
+  background-color: #084298;
+}
+
+.quantity-control span {
+  min-width: 20px;
+  text-align: center;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+/* ---------------- Buttons ---------------- */
+.btn-sm {
+  padding: 5px 10px;
+  font-size: 0.9rem;
+  border-radius: 5px;
+}
+
+/* ---------------- Alerts ---------------- */
+#cartMessage {
+  font-weight: 500;
+}
+
+/* ---------------- Favorites Card ---------------- */
+#favoritesContainer .product-card {
+  border-color: #ffc107;
+}
+
+#favoritesContainer .btn-primary {
+  background-color: #ffc107;
+  border-color: #ffc107;
+}
+
+#favoritesContainer .btn-primary:hover {
+  background-color: #e0a800;
+  border-color: #e0a800;
+}
+
+
+
